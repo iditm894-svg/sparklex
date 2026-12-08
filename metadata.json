@@ -1,0 +1,6 @@
+{
+  "name": "SparkLex — לימוד אנגלית חכם עם AI (ז׳–י״ב)",
+  "description": "פלטפורמת למידה עצמאית ותרגול אנגלית לתלמידי חטיבת ביניים ותיכון (5 יח״ל) בישראל, מבוססת תוכנית הלימודים 2020 ומלווה בסוכן AI אישי וכלי מורה.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
