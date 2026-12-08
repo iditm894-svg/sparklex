@@ -1,0 +1,95 @@
+{
+  "assignments": [
+    {
+      "id": "assign-default-1",
+      "unitId": "unit-present-simple-affirmative",
+      "unitTitleHe": "Present Simple – משפטים חיוביים והתאמת פועל",
+      "targetGrade": 7,
+      "targetLevel": "standard",
+      "teacherNoteHe": "להשלים את התרגול המודרך ואת הבוחן עד יום חמישי.",
+      "dueDate": "2026-11-28",
+      "createdAt": "2026-11-20T09:00:00.000Z"
+    },
+    {
+      "id": "assign-default-2",
+      "unitId": "unit-module-g-opinion-essay",
+      "unitTitleHe": "כתיבת חיבור דעה (Module G – 120–140 מילים)",
+      "targetGrade": 12,
+      "targetLevel": "standard",
+      "teacherNoteHe": "שימו לב למגבלת המילים (120–140 מילים) ולשימוש במילות קישור.",
+      "dueDate": "2026-11-30",
+      "createdAt": "2026-11-20T10:30:00.000Z"
+    }
+  ],
+  "customUnits": [],
+  "unitOverrides": {
+    "unit-present-simple-affirmative": {
+      "status": "verified",
+      "noteHe": "נבדק והותאם לדרישות Band II לכיתה ז׳.",
+      "updatedAt": "2026-11-20T08:00:00.000Z"
+    },
+    "unit-module-g-opinion-essay": {
+      "status": "verified",
+      "noteHe": "מותאם למחוון שאלון 16582 בחוברת 2025.",
+      "updatedAt": "2026-11-20T08:00:00.000Z"
+    }
+  },
+  "quizSubmissions": [
+    {
+      "id": "sub-demo-1",
+      "studentName": "נועה לוי",
+      "grade": 8,
+      "unitId": "unit-past-simple-irregular",
+      "unitTitleHe": "Past Simple – פעלים יוצאי דופן",
+      "level": "standard",
+      "score": 4,
+      "total": 5,
+      "mistakes": [
+        {
+          "questionEn": "Yesterday she ___ (buy) a new notebook.",
+          "userAnswer": "buyed",
+          "correctAnswer": "bought",
+          "errorCategory": "rule_application"
+        }
+      ],
+      "submittedAt": "2026-11-19T14:20:00.000Z"
+    },
+    {
+      "id": "sub-demo-2",
+      "studentName": "איתי כהן",
+      "grade": 11,
+      "unitId": "unit-passive-voice-tenses",
+      "unitTitleHe": "Passive Voice – סביל בזמנים שונים",
+      "level": "standard",
+      "score": 3,
+      "total": 5,
+      "mistakes": [
+        {
+          "questionEn": "The bridge ___ (build) in 2018.",
+          "userAnswer": "was build",
+          "correctAnswer": "was built",
+          "errorCategory": "rule_application"
+        },
+        {
+          "questionEn": "New laws ___ (pass) every year.",
+          "userAnswer": "are passing",
+          "correctAnswer": "are passed",
+          "errorCategory": "rule_gap"
+        }
+      ],
+      "submittedAt": "2026-11-20T16:45:00.000Z"
+    }
+  ],
+  "savedWords": [
+    {
+      "wordId": "lex-b3-1",
+      "word": "consequence",
+      "meaningHe": "תוצאה, השלכה",
+      "savedAt": "2026-11-20T12:00:00.000Z",
+      "reviewCount": 1,
+      "easeRating": "medium",
+      "nextReviewAt": "2026-11-21T12:00:00.000Z"
+    }
+  ],
+  "diagnosticResults": {}
+}
